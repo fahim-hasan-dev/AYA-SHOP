@@ -132,6 +132,9 @@ const buildServicePipeline = (matchStage: Record<string, any>, query: Record<str
             duration: 1,
             photos: 1,
             features: 1,
+              maxBookingsPerDay: 1,
+              clientRequirements: 1,
+              cancellationPolicy: 1,
             rating: 1,
             bookingCount: 1,
             providerInfo: 1,
@@ -210,7 +213,7 @@ const getAllServicesFromDB = async (user: any, query: Record<string, unknown>) =
     return getAllPublicServicesFromDB(query);
 };
 
-const getSingleServiceFromDB = async (id: string, user: JwtPayload) => {
+const getSingleServiceFromDB = async (id: string, user?: JwtPayload) => {
     const result = await Service.findById(id).populate([
         { path: 'category', select: ' _id name icon' },
         {
@@ -222,13 +225,13 @@ const getSingleServiceFromDB = async (id: string, user: JwtPayload) => {
         throw new ApiError(StatusCodes.NOT_FOUND, "Service not found");
     }
 
-    // Check if service is active - only for clients
-    if (user.role === USER_ROLES.CLIENT && !result.isActive) {
+    // Check if service is active - for clients and guests
+    if ((!user || user?.role === USER_ROLES.CLIENT) && !result.isActive) {
         throw new ApiError(StatusCodes.FORBIDDEN, "This service is currently inactive");
     }
 
     // Tracking views - Only for clients
-    if (user.role === USER_ROLES.CLIENT) {
+    if (user?.role === USER_ROLES.CLIENT) {
         const today = dayjs().format('YYYY-MM-DD');
         await ViewHistory.findOneAndUpdate(
             {
@@ -244,7 +247,7 @@ const getSingleServiceFromDB = async (id: string, user: JwtPayload) => {
     }
 
     // Add statistics for business owner
-    if (user.role === USER_ROLES.BUSINESS && result.provider._id.toString() === user.authId) {
+    if (user?.role === USER_ROLES.BUSINESS && result.provider._id.toString() === user?.authId) {
         console.log("Business owner")
         const totalViews = await ViewHistory.aggregate([
             { $match: { service: result._id } },
@@ -297,9 +300,38 @@ const getAvailableSlotsFromDB = async (serviceId: string, date: string) => {
         return []; // Closed on this day
     }
 
-    // Parse duration (e.g., "30 min", "1 hour", or just "30")
-    const durationMatch = service.duration.match(/\d+/);
-    const durationInMinutes = durationMatch ? parseInt(durationMatch[0]) : 30;
+    // Helper function to parse duration string to minutes
+    const parseDurationToMinutes = (durationStr: string): number => {
+        if (!durationStr) return 30;
+        const lowerDuration = durationStr.toLowerCase().trim();
+
+        const simpleNumber = Number(lowerDuration);
+        if (!isNaN(simpleNumber)) return simpleNumber;
+
+        const hourMatch = lowerDuration.match(/^(\d+(?:\.\d+)?)\s*(?:hours?|hrs?|h)$/);
+        if (hourMatch) return Math.round(parseFloat(hourMatch[1]) * 60);
+
+        const minMatch = lowerDuration.match(/^(\d+)\s*(?:minutes?|mins?|m)$/);
+        if (minMatch) return parseInt(minMatch[1], 10);
+
+        const combinedMatch = lowerDuration.match(/^(\d+(?:\.\d+)?)\s*(?:hours?|hrs?|h)\s*(\d+)\s*(?:minutes?|mins?|m)$/);
+        if (combinedMatch) {
+            return Math.round(parseFloat(combinedMatch[1]) * 60) + parseInt(combinedMatch[2], 10);
+        }
+
+        const fallbackDigitMatch = lowerDuration.match(/(\d+)/);
+        if (fallbackDigitMatch) {
+            const val = parseInt(fallbackDigitMatch[1], 10);
+            if (lowerDuration.includes("hour") || lowerDuration.includes("hr") || lowerDuration.includes("h")) {
+                return val * 60;
+            }
+            return val;
+        }
+
+        return 30;
+    };
+
+    const durationInMinutes = parseDurationToMinutes(service.duration);
 
     const slots = [];
     let current = businessHours.from;
@@ -432,7 +464,7 @@ export const ServiceService = {
     getAllPublicServicesFromDB,
     getMyServicesFromDB,
     getAdminServicesFromDB,
-    getSingleServiceFromDB,
+     getSingleServiceFromDB,
     updateServiceInDB,
     deleteServiceFromDB,
     getAvailableSlotsFromDB,

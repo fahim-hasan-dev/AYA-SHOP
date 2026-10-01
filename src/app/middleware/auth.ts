@@ -51,7 +51,7 @@ const auth =
 
 
                         if (verifyUser.role === USER_ROLES.BUSINESS) {
-                            const allowPaths = ['/api/v1/plan', '/api/v1/plan/create-checkout-session/:planId', "/api/v1/auth/add-phone"];
+                            const allowPaths = ['/api/v1/user/me', '/api/v1/user/profile', '/api/v1/user/business-profile', '/api/v1/category', '/api/v1/plan', '/api/v1/plan/create-checkout-session/:planId', '/api/v1/auth/add-phone'];
 
                             const currentPath = (req.baseUrl + req.path).replace(/\/$/, "");
 

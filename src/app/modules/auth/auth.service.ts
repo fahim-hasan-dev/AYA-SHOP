@@ -365,7 +365,9 @@ const verifyAccount = async (
       name: isUserExist.fullName,
       email: isUserExist.email!,
       image: isUserExist.image!,
-    }
+    businessStatus: isUserExist.business?.businessStatus,
+        subscribe: isUserExist.subscribe,
+      }
 
     return authResponse(
       StatusCodes.OK,
@@ -744,3 +746,4 @@ export const AuthServices = {
   adminLogin,
   addPhone
 }
+

@@ -23,7 +23,7 @@ const handleStripeWebhook = async (req: Request, res: Response) => {
         )
     }
 
-    const data = event.data.object as any
+    const data = event.data.object
     const eventType = event.type
 
     try {

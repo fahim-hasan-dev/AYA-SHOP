@@ -133,6 +133,8 @@ const handleLoginLogic = async (payload: ILoginData, isUserExist: IUser): Promis
     name: isUserExist.fullName,
     email: isUserExist.email!,
     image: isUserExist.image!,
+  businessStatus: isUserExist.business?.businessStatus,
+    subscribe: isUserExist.subscribe,
   }
 
   return authResponse(
@@ -171,3 +173,4 @@ export const authResponse = (
     ...(userInfo && { userInfo }),
   }
 }
+

@@ -1,0 +1,115 @@
+{Thu Oct 01 2026 11:02:12} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/user/me 204 - 0.042 ms
+{Thu Oct 01 2026 11:02:12} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/category 204 - 0.020 ms
+{Thu Oct 01 2026 11:02:12} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/category 304 - 8.951 ms
+{Thu Oct 01 2026 11:03:55} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/review/business/my-reviews?page=1&limit=2 204 - 0.037 ms
+{Thu Oct 01 2026 11:03:55} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/notification/unread-count 204 - 0.040 ms
+{Thu Oct 01 2026 11:03:55} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/review/business/my-reviews?page=1&limit=2 204 - 0.040 ms
+{Thu Oct 01 2026 11:03:55} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/notification/unread-count 204 - 0.038 ms
+{Thu Oct 01 2026 11:03:55} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/user/me 204 - 0.079 ms
+{Thu Oct 01 2026 11:03:55} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/category 204 - 0.044 ms
+{Thu Oct 01 2026 11:03:55} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/user/me 204 - 0.046 ms
+{Thu Oct 01 2026 11:03:55} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/category 204 - 0.023 ms
+{Thu Oct 01 2026 11:03:55} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/category 304 - 22.667 ms
+{Thu Oct 01 2026 11:03:55} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/category 304 - 9.766 ms
+{Thu Oct 01 2026 11:03:57} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/category 304 - 11.529 ms
+{Thu Oct 01 2026 11:03:57} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/category 304 - 6.516 ms
+{Thu Oct 01 2026 11:03:58} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/category 304 - 7.769 ms
+{Thu Oct 01 2026 11:03:58} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/category 304 - 7.617 ms
+{Thu Oct 01 2026 11:03:59} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/category 304 - 10.207 ms
+{Thu Oct 01 2026 11:03:59} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/category 304 - 7.279 ms
+{Thu Oct 01 2026 11:03:59} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/category 304 - 12.432 ms
+{Thu Oct 01 2026 11:03:59} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/category 304 - 8.525 ms
+{Thu Oct 01 2026 11:04:00} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/category 304 - 12.428 ms
+{Thu Oct 01 2026 11:04:00} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/category 304 - 4.553 ms
+{Thu Oct 01 2026 11:04:01} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/review/business/my-reviews?page=1&limit=2 204 - 0.053 ms
+{Thu Oct 01 2026 11:04:01} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/notification/unread-count 204 - 0.033 ms
+{Thu Oct 01 2026 11:04:01} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/review/business/my-reviews?page=1&limit=2 204 - 0.025 ms
+{Thu Oct 01 2026 11:04:01} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/notification/unread-count 204 - 0.051 ms
+{Thu Oct 01 2026 11:04:01} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/user/me 204 - 0.025 ms
+{Thu Oct 01 2026 11:04:01} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/category 204 - 0.067 ms
+{Thu Oct 01 2026 11:04:01} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/user/me 204 - 0.098 ms
+{Thu Oct 01 2026 11:04:01} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/category 204 - 0.021 ms
+{Thu Oct 01 2026 11:04:01} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/category 304 - 6.081 ms
+{Thu Oct 01 2026 11:04:01} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/category 304 - 8.441 ms
+{Thu Oct 01 2026 11:04:42} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/user/me 204 - 0.037 ms
+{Thu Oct 01 2026 11:04:42} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/user/me 204 - 0.017 ms
+{Thu Oct 01 2026 11:05:29} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/user/profile 204 - 0.040 ms
+{Thu Oct 01 2026 11:05:29} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/user/business-profile 204 - 0.026 ms
+{Thu Oct 01 2026 11:05:41} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/user/profile 204 - 0.034 ms
+{Thu Oct 01 2026 11:05:41} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/user/business-profile 204 - 0.030 ms
+{Thu Oct 01 2026 11:17:10} [AYA SHOP 🚀] info: [32m🚀 Database connected successfully[39m
+{Thu Oct 01 2026 11:17:10} [AYA SHOP 🚀] info: [32m🍁 Server connected successfully[39m
+{Thu Oct 01 2026 11:17:10} [AYA SHOP 🚀] info: [33m♻️  Application listening on port:5000[39m
+{Thu Oct 01 2026 11:17:10} [AYA SHOP 🚀] info: ℹ Admin user already exists
+{Thu Oct 01 2026 11:18:42} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/user/me 204 - 0.645 ms
+{Thu Oct 01 2026 11:18:42} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/user/me 200 - 33.324 ms
+{Thu Oct 01 2026 11:22:02} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/user/me 204 - 0.282 ms
+{Thu Oct 01 2026 11:22:02} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/user/me 204 - 0.172 ms
+{Thu Oct 01 2026 11:22:02} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/user/me 304 - 11.359 ms
+{Thu Oct 01 2026 11:22:02} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/user/me 304 - 12.681 ms
+{Thu Oct 01 2026 11:23:26} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/user/profile 204 - 0.040 ms
+{Thu Oct 01 2026 11:23:26} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/user/business-profile 204 - 0.037 ms
+{Thu Oct 01 2026 11:23:26} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - PATCH /api/v1/user/business-profile 200 - 168.115 ms
+{Thu Oct 01 2026 11:23:26} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - PATCH /api/v1/user/profile 200 - 174.121 ms
+{Thu Oct 01 2026 11:23:26} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/user/me 204 - 0.059 ms
+{Thu Oct 01 2026 11:23:26} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/user/me 200 - 5.509 ms
+{Thu Oct 01 2026 11:23:56} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/review/business/my-reviews?page=1&limit=2 204 - 0.126 ms
+{Thu Oct 01 2026 11:23:56} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/notification/unread-count 204 - 0.057 ms
+{Thu Oct 01 2026 11:23:56} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/review/business/my-reviews?page=1&limit=2 204 - 0.054 ms
+{Thu Oct 01 2026 11:23:56} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/notification/unread-count 204 - 0.079 ms
+{Thu Oct 01 2026 11:38:04} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/plan 204 - 0.068 ms
+{Thu Oct 01 2026 11:38:04} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 200 - 30.256 ms
+{Thu Oct 01 2026 11:38:32} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/plan 204 - 0.133 ms
+{Thu Oct 01 2026 11:38:32} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/plan 204 - 0.177 ms
+{Thu Oct 01 2026 11:38:33} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 27.421 ms
+{Thu Oct 01 2026 11:38:33} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 13.186 ms
+{Thu Oct 01 2026 11:44:31} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/plan 204 - 0.196 ms
+{Thu Oct 01 2026 11:44:31} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/plan 204 - 0.156 ms
+{Thu Oct 01 2026 11:44:32} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 40.336 ms
+{Thu Oct 01 2026 11:44:32} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 23.735 ms
+{Thu Oct 01 2026 11:44:34} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 19.100 ms
+{Thu Oct 01 2026 11:44:35} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 26.817 ms
+{Thu Oct 01 2026 11:44:44} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/review/business/my-reviews?page=1&limit=2 204 - 0.045 ms
+{Thu Oct 01 2026 11:44:44} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/notification/unread-count 204 - 0.058 ms
+{Thu Oct 01 2026 11:44:44} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/review/business/my-reviews?page=1&limit=2 204 - 0.037 ms
+{Thu Oct 01 2026 11:44:44} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/notification/unread-count 204 - 0.036 ms
+{Thu Oct 01 2026 11:44:45} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/plan 204 - 0.149 ms
+{Thu Oct 01 2026 11:44:45} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/plan 204 - 0.042 ms
+{Thu Oct 01 2026 11:44:45} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 16.079 ms
+{Thu Oct 01 2026 11:44:45} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 12.607 ms
+{Thu Oct 01 2026 11:44:56} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/plan 204 - 0.160 ms
+{Thu Oct 01 2026 11:44:56} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/plan 204 - 0.106 ms
+{Thu Oct 01 2026 11:44:56} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 38.370 ms
+{Thu Oct 01 2026 11:44:56} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 7.473 ms
+{Thu Oct 01 2026 11:44:58} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 17.961 ms
+{Thu Oct 01 2026 11:44:58} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 21.073 ms
+{Thu Oct 01 2026 11:52:47} [AYA SHOP 🚀] info: [32m🚀 Database connected successfully[39m
+{Thu Oct 01 2026 11:52:47} [AYA SHOP 🚀] info: [32m🍁 Server connected successfully[39m
+{Thu Oct 01 2026 11:52:47} [AYA SHOP 🚀] info: [33m♻️  Application listening on port:5000[39m
+{Thu Oct 01 2026 11:52:48} [AYA SHOP 🚀] info: ℹ Admin user already exists
+{Thu Oct 01 2026 11:52:52} [AYA SHOP 🚀] info: [32m🚀 Database connected successfully[39m
+{Thu Oct 01 2026 11:52:53} [AYA SHOP 🚀] info: [32m🍁 Server connected successfully[39m
+{Thu Oct 01 2026 11:52:53} [AYA SHOP 🚀] info: [33m♻️  Application listening on port:5000[39m
+{Thu Oct 01 2026 11:52:53} [AYA SHOP 🚀] info: ℹ Admin user already exists
+{Thu Oct 01 2026 11:53:47} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/plan 204 - 1.012 ms
+{Thu Oct 01 2026 11:53:47} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/plan 204 - 0.209 ms
+{Thu Oct 01 2026 11:53:47} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 30.885 ms
+{Thu Oct 01 2026 11:53:47} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 16.585 ms
+{Thu Oct 01 2026 11:54:10} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/plan 204 - 0.071 ms
+{Thu Oct 01 2026 11:54:10} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/plan 204 - 0.034 ms
+{Thu Oct 01 2026 11:54:10} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 8.593 ms
+{Thu Oct 01 2026 11:54:10} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 11.993 ms
+{Thu Oct 01 2026 11:54:11} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 8.703 ms
+{Thu Oct 01 2026 11:54:11} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 14.153 ms
+{Thu Oct 01 2026 11:54:12} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 9.784 ms
+{Thu Oct 01 2026 11:54:12} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 17.062 ms
+{Thu Oct 01 2026 11:54:25} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/review/business/my-reviews?page=1&limit=2 204 - 0.122 ms
+{Thu Oct 01 2026 11:54:25} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/notification/unread-count 204 - 0.067 ms
+{Thu Oct 01 2026 11:54:25} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/review/business/my-reviews?page=1&limit=2 204 - 0.126 ms
+{Thu Oct 01 2026 11:54:25} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/notification/unread-count 204 - 0.070 ms
+{Thu Oct 01 2026 11:54:25} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/plan 204 - 0.109 ms
+{Thu Oct 01 2026 11:54:25} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - OPTIONS /api/v1/plan 204 - 0.376 ms
+{Thu Oct 01 2026 11:54:25} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 19.822 ms
+{Thu Oct 01 2026 11:54:25} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 304 - 14.508 ms
+{Thu Oct 01 2026 11:55:31} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - POST /api/v1/auth/admin-login 200 - 229.583 ms
+{Thu Oct 01 2026 11:55:58} [AYA SHOP 🚀] info: ::ffff:10.10.26.182 - GET /api/v1/plan 200 - 6.753 ms

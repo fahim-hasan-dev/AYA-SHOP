@@ -7,76 +7,37 @@ const createAccount = (values: ICreateAccount) => {
     to: values.email,
     subject: `Verify your AYA SHOP account, ${values.name}`,
     html: `
-<body style="margin:0; padding:0; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+<body style="margin:0; padding:0; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color:#f4f6f8;">
   <table width="100%" cellpadding="0" cellspacing="0"
-         style="max-width:640px; margin:40px auto; background-color:#ffffff; border-radius:14px;
-                overflow:hidden; box-shadow:0 5px 25px rgba(0,0,0,0.08);">
-    
-    <!-- Header -->
+         style="max-width:560px; margin:40px auto; background-color:#ffffff; border-radius:10px;
+                padding:40px; box-shadow:0 2px 10px rgba(0,0,0,0.05);">
     <tr>
-      <td align="center" style="background:linear-gradient(135deg,#F5FAFF,#E6F0FF); padding:35px 20px; border-bottom:1px solid #0096FF33;">
-        <img src="https://i.ibb.co.com/Hf7XccNJ/Send-you-back-Final-logo-02-3.png" alt="AYA SHOP"
-             style="width:220px; height:auto; filter:drop-shadow(0 0 6px rgba(0,0,0,0.25));">
-      </td>
-    </tr>
+      <td>
+        <h2 style="color:#111827; font-size:22px; font-weight:700; margin-top:0; margin-bottom:16px;">
+          Verify Your Email
+        </h2>
 
-    <!-- Body -->
-    <tr>
-      <td style="padding:45px;">
-        <h1 style="color:#0096FF; font-size:26px; font-weight:700; margin-bottom:15px; text-align:center;">
-          Verify Your Email ✨
-        </h1>
-
-        <p style="color:#003060; font-size:16px; line-height:1.6; margin-bottom:25px; text-align:center;">
-          Hey <strong>${values.name}</strong>, welcome to <strong>AYA SHOP</strong>! 🎉<br>
-          Please verify your email to activate your account.
+        <p style="color:#4b5563; font-size:15px; line-height:1.6; margin-bottom:24px;">
+          Hello <strong>${values.name}</strong>,<br>
+          Your verification code for <strong>AYA SHOP</strong> is:
         </p>
 
-        <!-- OTP Box -->
-        <div style="background:linear-gradient(145deg,#EAF4FF,#D7E9FF); border:2px solid #0096FF; 
-                    border-radius:12px; padding:25px 0; text-align:center; margin:30px auto; max-width:300px;">
-          <span style="font-size:40px; font-weight:700; color:#003060; letter-spacing:6px;">
+        <!-- OTP Display -->
+        <div style="background-color:#f3f4f6; border-radius:8px; padding:18px; text-align:center; margin-bottom:24px;">
+          <span style="font-size:36px; font-weight:700; color:#111827; letter-spacing:8px;">
             ${values.otp}
           </span>
         </div>
 
-        <p style="color:#003060; font-size:15px; line-height:1.6; text-align:center;">
-          This code will expire in <strong>5 minutes</strong>.<br>
-          If you didn’t request this, you can safely ignore this email.
+        <p style="color:#4b5563; font-size:14px; line-height:1.6; margin-bottom:16px;">
+          This code will expire in <strong>5 minutes</strong>. If you did not request this code, please ignore this email.
         </p>
 
-        <!-- Tip -->
-        <div style="margin-top:35px; background-color:#fff8e1; border-left:6px solid #ffd54f; 
-                    border-radius:8px; padding:15px 18px;">
-          <p style="margin:0; color:#4a4a4a; font-size:14px;">
-            🔒 For security reasons, never share this code with anyone.
-          </p>
-        </div>
-
-        <!-- Button -->
-        <div style="text-align:center; margin-top:45px;">
-          <a href="${config.frontend_url}/otp-verify" 
-             style="background-color:#0096FF; color:#ffffff; padding:14px 32px; font-size:16px; 
-                    font-weight:600; border-radius:10px; text-decoration:none; display:inline-block; 
-                    box-shadow:0 4px 12px rgba(0,150,255,0.3); transition:all 0.3s;">
-            Open AYA SHOP 🚀
-          </a>
-        </div>
-      </td>
-    </tr>
-
-    <!-- Footer -->
-    <tr>
-      <td align="center" style="background:linear-gradient(135deg,#F5FAFF,#E6F0FF); padding:25px 20px; border-top:1px solid #0096FF33;">
-        <p style="margin:0; color:#003060; font-size:13px;">
-          © ${new Date().getFullYear()} <strong>AYA SHOP</strong>. All rights reserved.
-        </p>
-        <p style="margin:6px 0 0; color:#003060; font-size:13px;">
-          Powered by <strong style="color:#0096FF;">AYA SHOP API</strong> ✨
+        <p style="color:#6b7280; font-size:13px; line-height:1.5; margin-bottom:0; border-top:1px solid #e5e7eb; padding-top:16px;">
+          🔒 For security reasons, never share this verification code with anyone.
         </p>
       </td>
     </tr>
-
   </table>
 </body>
     `,
@@ -90,77 +51,37 @@ const resetPassword = (values: IResetPassword) => {
     to: values.email,
     subject: `Reset your AYA SHOP password, ${values.name}`,
     html: `
-<body style="margin:0; padding:0; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+<body style="margin:0; padding:0; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color:#f4f6f8;">
   <table width="100%" cellpadding="0" cellspacing="0"
-         style="max-width:640px; margin:40px auto; background-color:#ffffff; border-radius:14px;
-                overflow:hidden; box-shadow:0 5px 25px rgba(0,0,0,0.08);">
-    
-    <!-- Header -->
+         style="max-width:560px; margin:40px auto; background-color:#ffffff; border-radius:10px;
+                padding:40px; box-shadow:0 2px 10px rgba(0,0,0,0.05);">
     <tr>
-      <td align="center" style="background:linear-gradient(135deg,#F5FAFF,#E6F0FF); padding:35px 20px; border-bottom:1px solid #0096FF33;">
-        <img src="https://i.ibb.co.com/Hf7XccNJ/Send-you-back-Final-logo-02-3.png" alt="AYA SHOP"
-             style="width:220px; height:auto; filter:drop-shadow(0 0 6px rgba(0,0,0,0.25));">
-      </td>
-    </tr>
+      <td>
+        <h2 style="color:#111827; font-size:22px; font-weight:700; margin-top:0; margin-bottom:16px;">
+          Password Reset Code
+        </h2>
 
-    <!-- Body -->
-    <tr>
-      <td style="padding:45px;">
-        <h1 style="color:#0096FF; font-size:26px; font-weight:700; margin-bottom:15px; text-align:center;">
-          Password Reset Request 🔐
-        </h1>
-
-        <p style="color:#003060; font-size:16px; line-height:1.6; margin-bottom:25px; text-align:center;">
-          Hi <strong>${values.name}</strong>, 👋<br>
-          We received a request to reset your password for your <strong>AYA SHOP</strong> account.
-          <br>Enter the code below to complete the process:
+        <p style="color:#4b5563; font-size:15px; line-height:1.6; margin-bottom:24px;">
+          Hello <strong>${values.name}</strong>,<br>
+          We received a request to reset your password for your <strong>AYA SHOP</strong> account. Your verification code is:
         </p>
 
-        <!-- OTP Box -->
-        <div style="background:linear-gradient(145deg,#EAF4FF,#D7E9FF); border:2px solid #0096FF;
-                    border-radius:12px; padding:25px 0; text-align:center; margin:30px auto; max-width:300px;">
-          <span style="font-size:40px; font-weight:700; color:#003060; letter-spacing:6px;">
+        <!-- OTP Display -->
+        <div style="background-color:#f3f4f6; border-radius:8px; padding:18px; text-align:center; margin-bottom:24px;">
+          <span style="font-size:36px; font-weight:700; color:#111827; letter-spacing:8px;">
             ${values.otp}
           </span>
         </div>
 
-        <p style="color:#003060; font-size:15px; line-height:1.6; text-align:center;">
-          This verification code is valid for <strong>5 minutes</strong>.<br>
-          If you didn’t request this, please ignore this email — your account is safe.
+        <p style="color:#4b5563; font-size:14px; line-height:1.6; margin-bottom:16px;">
+          This code will expire in <strong>5 minutes</strong>. If you did not request a password reset, please ignore this email.
         </p>
 
-        <!-- Tip -->
-        <div style="margin-top:35px; background-color:#fff8e1; border-left:6px solid #ffd54f;
-                    border-radius:8px; padding:15px 18px;">
-          <p style="margin:0; color:#4a4a4a; font-size:14px;">
-            ⚠️ <strong>Security Tip:</strong> Never share your reset code with anyone. AYA SHOP will never ask for it.
-          </p>
-        </div>
-
-        <!-- Button -->
-        <div style="text-align:center; margin-top:45px;">
-          <a href="${config.frontend_url}/otp-verify" target="_blank"
-             style="background-color:#0096FF; color:#ffffff; padding:14px 32px; font-size:16px;
-                    font-weight:600; border-radius:10px; text-decoration:none; display:inline-block;
-                    box-shadow:0 4px 12px rgba(0,150,255,0.3); transition:all 0.3s;">
-            🔑 Reset Password
-          </a>
-        </div>
-      </td>
-    </tr>
-
-    <!-- Footer -->
-    <tr>
-      <td align="center" style="background:linear-gradient(135deg,#F5FAFF,#E6F0FF); padding:25px 20px; border-top:1px solid #0096FF33;">
-        <p style="margin:0; color:#003060; font-size:13px;">
-          © ${new Date().getFullYear()} <strong>AYA SHOP</strong>. All rights reserved.
-        </p>
-        <p style="margin:6px 0 0; color:#003060; font-size:13px;">
-          Powered by <strong style="color:#0096FF;">AYA SHOP API</strong> ✨
+        <p style="color:#6b7280; font-size:13px; line-height:1.5; margin-bottom:0; border-top:1px solid #e5e7eb; padding-top:16px;">
+          🔒 For security reasons, never share this verification code with anyone.
         </p>
       </td>
     </tr>
-
   </table>
 </body>
     `,
@@ -182,85 +103,37 @@ const resendOtp = (values: {
     to: values.email,
     subject: `${isReset ? 'Password Reset' : 'Account Verification'} - New Code`,
     html: `
-   <body style="margin:0; padding:0; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+<body style="margin:0; padding:0; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color:#f4f6f8;">
   <table width="100%" cellpadding="0" cellspacing="0"
-         style="max-width:640px; margin:40px auto; background:#ffffff; border-radius:14px;
-                overflow:hidden; box-shadow:0 5px 25px rgba(0,0,0,0.08);">
-
-    <!-- Header -->
+         style="max-width:560px; margin:40px auto; background-color:#ffffff; border-radius:10px;
+                padding:40px; box-shadow:0 2px 10px rgba(0,0,0,0.05);">
     <tr>
-      <td align="center" style="background-color:#f1f8f4; padding:35px 20px; border-top:1px solid #e6f4ea;">
-        <img src="https://i.ibb.co.com/Hf7XccNJ/Send-you-back-Final-logo-02-3.png" alt="AYA SHOP"
-             style="width:210px; height:auto; filter:drop-shadow(0 0 6px rgba(0,0,0,0.3));">
-      </td>
-    </tr>
+      <td>
+        <h2 style="color:#111827; font-size:22px; font-weight:700; margin-top:0; margin-bottom:16px;">
+          ${isReset ? 'Password Reset Code' : 'Verify Your Email'}
+        </h2>
 
-    <!-- Body -->
-    <tr>
-      <td style="padding:45px;">
-        <h1 style="color:#1b4332; font-size:26px; font-weight:700; margin-bottom:15px; text-align:center;">
-          ${isReset ? 'Reset Your Password 🔐' : 'Verify Your Account 🚀'}
-        </h1>
-
-        <p style="color:#3a5a40; font-size:16px; line-height:1.6; margin-bottom:25px; text-align:center;">
-          Hi <strong>${values.name}</strong>, 👋<br>
-          ${isReset
-        ? 'You requested a new verification code to reset your AYA SHOP password.'
-        : 'Here is your new verification code to complete your AYA SHOP account setup.'
-      }<br>
-          Use the code below to continue:
+        <p style="color:#4b5563; font-size:15px; line-height:1.6; margin-bottom:24px;">
+          Hello <strong>${values.name}</strong>,<br>
+          Here is your new verification code for <strong>AYA SHOP</strong>:
         </p>
 
-        <!-- OTP Box -->
-        <div style="background:linear-gradient(145deg,#d8f3dc,#b7e4c7);
-                    border:2px solid #52b788; border-radius:12px;
-                    padding:25px 0; text-align:center;
-                    margin:30px auto; max-width:300px;">
-          <span style="font-size:40px; font-weight:700; color:#1b4332; letter-spacing:6px;">
+        <!-- OTP Display -->
+        <div style="background-color:#f3f4f6; border-radius:8px; padding:18px; text-align:center; margin-bottom:24px;">
+          <span style="font-size:36px; font-weight:700; color:#111827; letter-spacing:8px;">
             ${values.otp}
           </span>
         </div>
 
-        <p style="color:#3a5a40; font-size:15px; line-height:1.6; text-align:center;">
-          This code is valid for <strong>5 minutes</strong>.<br>
-          If this was not you, please ignore the email.
+        <p style="color:#4b5563; font-size:14px; line-height:1.6; margin-bottom:16px;">
+          This code will expire in <strong>5 minutes</strong>. If you did not request this code, please ignore this email.
         </p>
 
-        <!-- Tip -->
-        <div style="margin-top:35px; background-color:#fff8e1;
-                    border-left:6px solid #ffd54f;
-                    border-radius:8px; padding:15px 18px;">
-          <p style="margin:0; color:#4a4a4a; font-size:14px;">
-            🔒 <strong>Security Tip:</strong> Never share your OTP with anyone. AYA SHOP
- will never request it.
-          </p>
-        </div>
-
-        <!-- Button -->
-        <div style="text-align:center; margin-top:45px;">
-          <a href="${config.frontend_url}/otp-verify"
-             style="background-color:#2d6a4f; color:#ffffff; padding:14px 32px;
-                    font-size:16px; font-weight:600; border-radius:10px;
-                    text-decoration:none; display:inline-block;
-                    box-shadow:0 4px 12px rgba(45,106,79,0.3);">
-            ${isReset ? 'Reset Password' : 'Verify Account'}
-          </a>
-        </div>
-      </td>
-    </tr>
-
-    <!-- Footer -->
-    <tr>
-      <td align="center" style="background-color:#f1f8f4; padding:25px 20px; border-top:1px solid #e6f4ea;">
-        <p style="margin:0; color:#52796f; font-size:13px;">
-          © ${new Date().getFullYear()} <strong>AYA SHOP</strong>. All rights reserved.
-        </p>
-        <p style="margin:6px 0 0; color:#3a5a40; font-size:13px;">
-          Powered by <strong style="color:#1b4332;">AYA SHOP API</strong> 🚀
+        <p style="color:#6b7280; font-size:13px; line-height:1.5; margin-bottom:0; border-top:1px solid #e5e7eb; padding-top:16px;">
+          🔒 For security reasons, never share this verification code with anyone.
         </p>
       </td>
     </tr>
-
   </table>
 </body>
     `,

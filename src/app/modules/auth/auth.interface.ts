@@ -38,5 +38,8 @@ export type IAuthResponse = {
         name: string
         email: string
         image?: string
+        businessStatus?: string
+        subscribe?: boolean
     }
 }
+

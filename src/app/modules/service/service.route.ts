@@ -38,12 +38,10 @@ router.get("/top-rated",
 );
 
 router.get("/:id",
-    auth(USER_ROLES.BUSINESS, USER_ROLES.ADMIN, USER_ROLES.CLIENT),
     ServiceController.getSingleService
 );
 
 router.get("/:id/availability",
-    auth(USER_ROLES.BUSINESS, USER_ROLES.ADMIN, USER_ROLES.CLIENT),
     ServiceController.getAvailableSlots
 );
 
