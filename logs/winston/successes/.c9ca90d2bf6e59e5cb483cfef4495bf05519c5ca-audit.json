@@ -6,54 +6,9 @@
     "auditLog": "D:\\Fahim\\projects\\AYA-SHOP\\logs\\winston\\successes\\.c9ca90d2bf6e59e5cb483cfef4495bf05519c5ca-audit.json",
     "files": [
         {
-            "date": 1789788072038,
-            "name": "D:\\Fahim\\projects\\AYA-SHOP\\logs\\winston\\successes\\aya-shop-2026-09-19-09-success.log",
-            "hash": "586578aab9477c8da1b8154edee4f5ca79fa5116a41661a6143eb6caf8d44207"
-        },
-        {
-            "date": 1789790825067,
-            "name": "D:\\Fahim\\projects\\AYA-SHOP\\logs\\winston\\successes\\aya-shop-2026-09-19-10-success.log",
-            "hash": "19949263ee455666a3c91c5657470a69deafc704d5c1f22579b286340667ab3e"
-        },
-        {
-            "date": 1790227118183,
-            "name": "D:\\Fahim\\projects\\AYA-SHOP\\logs\\winston\\successes\\aya-shop-2026-09-24-11-success.log",
-            "hash": "e8e07e47813eedd4dfdc8a28bcc8b259d15bed0a0f60eec24c658b0001bb8289"
-        },
-        {
-            "date": 1790828497005,
-            "name": "D:\\Fahim\\projects\\AYA-SHOP\\logs\\winston\\successes\\aya-shop-2026-10-01-10-success.log",
-            "hash": "d1687bbaa2c966390a12569221b676773a82b37886f411f0d24ee59e13fb7ffa"
-        },
-        {
-            "date": 1790830932690,
-            "name": "D:\\Fahim\\projects\\AYA-SHOP\\logs\\winston\\successes\\aya-shop-2026-10-01-11-success.log",
-            "hash": "def8e5de473a33c59a31bf2de8f60a614180d6886f52428990af7833b5e2ec0b"
-        },
-        {
-            "date": 1790834462366,
-            "name": "D:\\Fahim\\projects\\AYA-SHOP\\logs\\winston\\successes\\aya-shop-2026-10-01-12-success.log",
-            "hash": "c76938dc1ba86ba188939ef269837de54ef1b8849724dad31417e18ff428767b"
-        },
-        {
-            "date": 1790838027774,
-            "name": "D:\\Fahim\\projects\\AYA-SHOP\\logs\\winston\\successes\\aya-shop-2026-10-01-13-success.log",
-            "hash": "680dd4b6ccc902dfd6244b0d29339ee6007e679a3ff9e172a1023650df741892"
-        },
-        {
-            "date": 1790843115012,
-            "name": "D:\\Fahim\\projects\\AYA-SHOP\\logs\\winston\\successes\\aya-shop-2026-10-01-14-success.log",
-            "hash": "96848eba1ec8c3786d465a16ff62f0a8eab31f7600aea3c730117812b5ca2abe"
-        },
-        {
-            "date": 1790847304042,
-            "name": "D:\\Fahim\\projects\\AYA-SHOP\\logs\\winston\\successes\\aya-shop-2026-10-01-15-success.log",
-            "hash": "207ed4f25bcbf0f3007a8b3edf167583bb991f8128fd2c345c9bd4f3387be187"
-        },
-        {
-            "date": 1790848928462,
-            "name": "D:\\Fahim\\projects\\AYA-SHOP\\logs\\winston\\successes\\aya-shop-2026-10-01-16-success.log",
-            "hash": "be48709b9b7546894bd629d86a9f37356ad95c531d506e171e99488af6d5f16c"
+            "date": 1792463838259,
+            "name": "D:\\Fahim\\projects\\AYA-SHOP\\logs\\winston\\successes\\aya-shop-2026-10-20-08-success.log",
+            "hash": "b8adccd1e382ef2c1f37362fa6637b3493be9c485faad536d3917f9c04a1b0be"
         }
     ],
     "hashType": "sha256"

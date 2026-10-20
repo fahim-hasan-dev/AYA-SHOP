@@ -1,0 +1,6 @@
+{Tue Oct 20 2026 08:37:32} [AYA SHOP 🐞] error: ::ffff:10.10.26.182 - GET /api/v1/meta/landing-stats 401 - 52.536 ms
+{Tue Oct 20 2026 08:38:00} [AYA SHOP 🐞] error: ::ffff:10.10.26.182 - GET /api/v1/meta/landing-stats 404 - 2.753 ms
+{Tue Oct 20 2026 08:38:00} [AYA SHOP 🐞] error: ::ffff:10.10.26.182 - GET /api/v1/meta/landing-stats 404 - 6.686 ms
+{Tue Oct 20 2026 08:39:48} [AYA SHOP 🐞] error: ::ffff:10.10.26.182 - POST /api/v1/auth/login 407 - 280.909 ms
+{Tue Oct 20 2026 08:39:58} [AYA SHOP 🐞] error: ::ffff:10.10.26.182 - GET /api/v1/meta/landing-stats 404 - 3.468 ms
+{Tue Oct 20 2026 08:39:58} [AYA SHOP 🐞] error: ::ffff:10.10.26.182 - GET /api/v1/meta/landing-stats 404 - 7.870 ms

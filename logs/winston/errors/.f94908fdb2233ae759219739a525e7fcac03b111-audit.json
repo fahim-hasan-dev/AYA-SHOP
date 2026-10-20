@@ -1,0 +1,30 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "D:\\Fahim\\projects\\AYA\\AYA-SHOP\\logs\\winston\\errors\\.f94908fdb2233ae759219739a525e7fcac03b111-audit.json",
+    "files": [
+        {
+            "date": 1792466045278,
+            "name": "D:\\Fahim\\projects\\AYA\\AYA-SHOP\\logs\\winston\\errors\\aya-shop-2026-10-20-09-error.log",
+            "hash": "4d13d85fcd2cb6b46ba5ada9e3bb02c309bc88e98f7a2c291a1924ba8eaeeb8e"
+        },
+        {
+            "date": 1792469776232,
+            "name": "D:\\Fahim\\projects\\AYA\\AYA-SHOP\\logs\\winston\\errors\\aya-shop-2026-10-20-10-error.log",
+            "hash": "50038fa4032552929bd0bb933e58c17ce4f06e3be92996862a8d7964d1bca9b5"
+        },
+        {
+            "date": 1792475595173,
+            "name": "D:\\Fahim\\projects\\AYA\\AYA-SHOP\\logs\\winston\\errors\\aya-shop-2026-10-20-11-error.log",
+            "hash": "a44251f0825f72682d37303e321c52694867168cbfa9175bf38a080165721306"
+        },
+        {
+            "date": 1792478055176,
+            "name": "D:\\Fahim\\projects\\AYA\\AYA-SHOP\\logs\\winston\\errors\\aya-shop-2026-10-20-12-error.log",
+            "hash": "f0a81e162cb5ee473abff5f0e3df37999171aade9930d0c412510c469de670b0"
+        }
+    ],
+    "hashType": "sha256"
+}

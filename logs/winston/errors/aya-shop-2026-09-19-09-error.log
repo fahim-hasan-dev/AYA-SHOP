@@ -1,6 +1,0 @@
-{Sat Sep 19 2026 09:25:44} [AYA SHOP 🐞] error: ::ffff:10.10.26.182 - POST /api/v1/auth/login 407 - 242.872 ms
-{Sat Sep 19 2026 09:25:47} [AYA SHOP 🐞] error: Email Mail command failed: 550-Requested action not taken: mailbox unavailable
-550-Sender address is not allowed.
-550 0LhPuw-1wUMLE2RUG-00mI7I
-{Sat Sep 19 2026 09:30:19} [AYA SHOP 🐞] error: ::ffff:10.10.26.182 - POST /api/v1/auth/login 407 - 26.974 ms
-{Sat Sep 19 2026 09:52:25} [AYA SHOP 🐞] error: ::ffff:10.10.26.182 - POST /api/v1/auth/login 407 - 30.461 ms
