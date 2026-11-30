@@ -4,6 +4,15 @@ import sendResponse from "../../../shared/sendResponse";
 import { StatusCodes } from "http-status-codes";
 import { ServiceService } from "./service.service";
 
+const adminCreateService = catchAsync(async (req: Request, res: Response) => {
+    const result = await ServiceService.adminCreateServiceToDB(req.body);
+    sendResponse(res, {
+        statusCode: StatusCodes.CREATED,
+        success: true,
+        message: "Service created successfully",
+        data: result,
+    });
+});
 const createService = catchAsync(async (req: Request, res: Response) => {
     const result = await ServiceService.createServiceToDB(req.user.authId, req.body);
     sendResponse(res, {
@@ -111,6 +120,7 @@ const toggleServiceStatus = catchAsync(async (req: Request, res: Response) => {
 
 export const ServiceController = {
     createService,
+    adminCreateService,
     getAllServices,
     getMyServices,
     getAdminServices,

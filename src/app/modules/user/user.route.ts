@@ -8,6 +8,22 @@ import { fileAndBodyProcessorUsingDiskStorage } from '../../middleware/processRe
 
 const router = express.Router()
 
+router.post(
+  '/admin/create-business',
+  auth(USER_ROLES.ADMIN, ADMIN_ROLES.SUPER_ADMIN),
+  fileAndBodyProcessorUsingDiskStorage(),
+  validateRequest(UserValidations.adminCreateBusinessSchema),
+  UserController.adminCreateBusiness,
+)
+
+router.post(
+  '/admin/create-provider',
+  auth(USER_ROLES.ADMIN, ADMIN_ROLES.SUPER_ADMIN),
+  fileAndBodyProcessorUsingDiskStorage(),
+  validateRequest(UserValidations.adminCreateBusinessSchema),
+  UserController.adminCreateBusiness,
+)
+
 router.get(
   '/me',
   auth(USER_ROLES.CLIENT, USER_ROLES.BUSINESS, USER_ROLES.ADMIN),

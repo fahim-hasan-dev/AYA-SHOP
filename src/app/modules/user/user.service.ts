@@ -9,6 +9,7 @@ import QueryBuilder from '../../builder/QueryBuilder'
 import config from '../../../config'
 import { CategoryModel } from '../category/category.model'
 import { NotificationService } from '../notification/notification.service'
+import mongoose from 'mongoose'
 
 
 const getAllUser = async (query: Record<string, unknown>) => {
@@ -225,6 +226,87 @@ const updateBusinessStatus = async (
     return result
 }
 
+const adminCreateBusiness = async (payload: any) => {
+    const email = payload.email?.toLowerCase().trim();
+
+    const isUserExist = await User.findOne({
+        email,
+        status: { $nin: [USER_STATUS.DELETED] },
+    });
+
+    if (isUserExist) {
+        throw new ApiError(
+            StatusCodes.BAD_REQUEST,
+            'An account with this email already exists.'
+        );
+    }
+
+    let categoryId = undefined;
+    if (payload.category && mongoose.Types.ObjectId.isValid(payload.category)) {
+        const isExistCategory = await CategoryModel.findById(payload.category);
+        if (isExistCategory) {
+            categoryId = isExistCategory._id;
+        }
+    }
+
+    const defaultBusinessHours = {
+        monday: { from: "09:00", to: "18:00" },
+        tuesday: { from: "09:00", to: "18:00" },
+        wednesday: { from: "09:00", to: "18:00" },
+        thursday: { from: "09:00", to: "18:00" },
+        friday: { from: "09:00", to: "18:00" },
+        saturday: { from: "09:00", to: "18:00" },
+        sunday: { from: "09:00", to: "18:00" },
+    };
+
+    const businessName = payload.businessName?.trim() || `${payload.fullName}'s Business`;
+
+    const newUserData: any = {
+        fullName: payload.fullName,
+        email,
+        password: payload.password,
+        phone: payload.phone || undefined,
+        image: payload.image || payload.logo || "",
+        role: USER_ROLES.BUSINESS,
+        status: USER_STATUS.ACTIVE,
+        verified: true, // Auto-verified: No email verification needed
+        subscribe: true, // Auto-subscribed: No subscription needed
+        authentication: {
+            restrictionLeftAt: null,
+            resetPassword: false,
+            wrongLoginAttempts: 0,
+            oneTimeCode: "",
+            latestRequestAt: new Date(),
+            expiresAt: undefined,
+            requestCount: 0,
+            authType: 'createAccount' as const,
+        },
+        business: {
+            businessName,
+            category: categoryId,
+            description: payload.description || "",
+            yearsInBusiness: payload.yearsInBusiness ? Number(payload.yearsInBusiness) : undefined,
+            employeesCount: payload.employeesCount ? Number(payload.employeesCount) : undefined,
+            address: payload.address || "",
+            city: payload.city || "",
+            state: payload.state || "",
+            zipCode: payload.zipCode || "",
+            website: payload.website || "",
+            logo: payload.logo || payload.image || "",
+            primaryDocuments: payload.primaryDocuments || [],
+            secondaryDocuments: payload.secondaryDocuments || [],
+            photos: payload.photos || [],
+            businessStatus: BUSINESS_STATUS.APPROVED, // Auto-approved
+            stripeOnboardingCompleted: false,
+            businessHours: payload.businessHours || defaultBusinessHours,
+        },
+    };
+
+    const createdUser = await User.create(newUserData);
+    const result = await User.findById(createdUser._id).select('-password -authentication');
+    return result;
+};
+
 export const UserServices = {
     updateProfile,
     getAllUser,
@@ -234,5 +316,6 @@ export const UserServices = {
     deleteMyAccount,
     insertAdminIntoDB,
     updateBusinessProfile,
-    updateBusinessStatus
+    updateBusinessStatus,
+    adminCreateBusiness,
 }

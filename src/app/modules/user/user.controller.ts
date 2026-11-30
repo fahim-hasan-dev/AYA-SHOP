@@ -99,6 +99,16 @@ const updateBusinessStatus = catchAsync(async (req: Request, res: Response) => {
   })
 })
 
+const adminCreateBusiness = catchAsync(async (req: Request, res: Response) => {
+  const result = await UserServices.adminCreateBusiness(req.body)
+  sendResponse(res, {
+    statusCode: StatusCodes.CREATED,
+    success: true,
+    message: 'Business account created successfully',
+    data: result,
+  })
+})
+
 export const UserController = {
   getAllUser,
   updateProfile,
@@ -107,5 +117,6 @@ export const UserController = {
   getProfile,
   deleteMyAccount,
   updateBusinessProfile,
-  updateBusinessStatus
+  updateBusinessStatus,
+  adminCreateBusiness,
 }

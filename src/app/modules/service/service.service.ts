@@ -7,6 +7,7 @@ import QueryBuilder from "../../builder/QueryBuilder";
 import { CategoryModel } from "../category/category.model";
 import { JwtPayload } from "jsonwebtoken";
 import { USER_ROLES } from "../user/user.interface";
+import { User } from "../user/user.model";
 import mongoose from "mongoose";
 import { ViewHistory } from "../viewHistory/viewHistory.model";
 import dayjs from "dayjs";
@@ -18,6 +19,61 @@ const createServiceToDB = async (providerId: string, payload: IService) => {
     if (!isExistCategory) {
         throw new ApiError(StatusCodes.NOT_FOUND, "Category not found");
     }
+    const result = await Service.create(payload);
+    return result;
+};
+
+const adminCreateServiceToDB = async (payload: any) => {
+    if (!payload.provider) {
+        throw new ApiError(StatusCodes.BAD_REQUEST, "Business provider is required");
+    }
+
+    const providerUser = await User.findById(payload.provider);
+    if (!providerUser) {
+        throw new ApiError(StatusCodes.NOT_FOUND, "Selected business provider not found");
+    }
+    if (providerUser.role !== USER_ROLES.BUSINESS) {
+        throw new ApiError(StatusCodes.BAD_REQUEST, "Selected provider is not a business account");
+    }
+
+    const isExistCategory = await CategoryModel.findById(payload.category);
+    if (!isExistCategory) {
+        throw new ApiError(StatusCodes.NOT_FOUND, "Category not found");
+    }
+
+    if (typeof payload.features === "string") {
+        try {
+            payload.features = JSON.parse(payload.features);
+        } catch {
+            payload.features = payload.features.split(",").map((f: string) => f.trim()).filter(Boolean);
+        }
+    }
+
+    if (typeof payload.photos === "string") {
+        try {
+            payload.photos = JSON.parse(payload.photos);
+        } catch {
+            payload.photos = [payload.photos];
+        }
+    }
+
+    if (!payload.photos || (Array.isArray(payload.photos) && payload.photos.length === 0)) {
+        payload.photos = ["/photos/default-service.jpg"];
+    }
+
+    if (!payload.cancellationPolicy) {
+        payload.cancellationPolicy = "Cancellation is available up to 24 hours prior to appointment.";
+    }
+    if (!payload.clientRequirements) {
+        payload.clientRequirements = "None";
+    }
+    if (!payload.maxBookingsPerDay) {
+        payload.maxBookingsPerDay = 5;
+    }
+    if (!payload.serviceType) {
+        payload.serviceType = "paid";
+    }
+
     const result = await Service.create(payload);
     return result;
 };
@@ -460,6 +516,7 @@ const deleteServiceFromDB = async (user: JwtPayload, id: string) => {
 
 export const ServiceService = {
     createServiceToDB,
+    adminCreateServiceToDB,
     getAllServicesFromDB,
     getAllPublicServicesFromDB,
     getMyServicesFromDB,

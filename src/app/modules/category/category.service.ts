@@ -10,21 +10,37 @@ const createCategory = async (payload: ICategory) => {
 
 // Get all categories
 const getAllCategories = async (query: Record<string, unknown>) => {
-  const categoryQueryBuilder = new QueryBuilder(CategoryModel.find({ isActive: true, parent: null }), query)
+  const queryObj = { ...query };
+  const filterCondition: any = {};
+  if (queryObj.showAll === 'true' || queryObj.all === 'true') {
+    // Show all categories without active filter
+  } else if (queryObj.isActive !== undefined) {
+    filterCondition.isActive = queryObj.isActive === 'true';
+  } else {
+    filterCondition.isActive = { $ne: false };
+  }
+
+  delete queryObj.showAll;
+  delete queryObj.all;
+  delete queryObj.isActive;
+
+  const categoryQueryBuilder = new QueryBuilder(CategoryModel.find(filterCondition), queryObj)
+    .search(['name'])
     .filter()
-    .fields()
+    .sort()
+    .fields();
 
-  const totalCategories = await CategoryModel.countDocuments()
-
-  const categories = await categoryQueryBuilder.modelQuery
+  const categories = await categoryQueryBuilder.modelQuery.lean();
+  const totalCategories = await CategoryModel.countDocuments(filterCondition);
 
   return {
     categories,
+    totalCategories,
   };
 };
 
 // Update service
-const updateCategory = async (id: string, payload: ICategory) => {
+const updateCategory = async (id: string, payload: Partial<ICategory>) => {
   const result = await CategoryModel.findByIdAndUpdate(id, payload, {
     new: true,
   });
@@ -36,7 +52,6 @@ const deleteCategory = async (id: string) => {
   const result = await CategoryModel.findByIdAndDelete(id);
   return result;
 };
-
 
 export const serviceService = {
   createCategory,

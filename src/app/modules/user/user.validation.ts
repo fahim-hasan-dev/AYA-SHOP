@@ -73,6 +73,28 @@ export const updateBusinessStatusSchema = z.object({
   })
 });
 
+export const adminCreateBusinessSchema = z.object({
+  body: z.object({
+    fullName: z.string().min(1, "Owner full name is required"),
+    email: z.string().email("Invalid email address").toLowerCase().trim(),
+    password: z.string().min(6, "Password must be at least 6 characters"),
+    businessName: z.string().min(1, "Business name is required"),
+    category: z.string().optional(),
+    phone: z.string().optional(),
+    description: z.string().optional(),
+    yearsInBusiness: z.coerce.number().optional(),
+    employeesCount: z.coerce.number().optional(),
+    address: z.string().optional(),
+    city: z.string().optional(),
+    state: z.string().optional(),
+    zipCode: z.string().optional(),
+    website: z.string().optional(),
+    logo: z.string().optional(),
+    image: z.string().optional(),
+    photos: z.array(z.string()).optional(),
+  }),
+});
+
 export const UserValidations = {
   userSignupSchema,
   userLoginSchema,
@@ -80,4 +102,5 @@ export const UserValidations = {
   changePasswordSchema,
   updateBusinessSchema,
   updateBusinessStatusSchema,
+  adminCreateBusinessSchema,
 };

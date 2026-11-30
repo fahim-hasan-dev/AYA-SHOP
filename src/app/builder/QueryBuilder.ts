@@ -40,6 +40,8 @@ filter() {
     'withLocked',
     'showHidden',
     'download',
+    'all',
+    'showAll',
   ]
   excludeFields.forEach(el => delete queryObj[el])
 

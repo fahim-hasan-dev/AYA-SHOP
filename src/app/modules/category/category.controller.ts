@@ -3,10 +3,14 @@ import sendResponse from "../../../shared/sendResponse";
 import { serviceService } from "./category.service";
 import { ICategory } from "./category.interface";
 import { StatusCodes } from "http-status-codes";
+import catchAsync from "../../../shared/catchAsync";
 
-// create service
-const createCategory = async (req: Request, res: Response) => {
+// Create category
+const createCategory = catchAsync(async (req: Request, res: Response) => {
   const payload = req.body;
+  if (!payload.image) {
+    payload.image = "https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=1000";
+  }
   const result = await serviceService.createCategory(payload);
   sendResponse<ICategory>(res, {
     statusCode: StatusCodes.CREATED,
@@ -14,10 +18,10 @@ const createCategory = async (req: Request, res: Response) => {
     message: "Category created successfully",
     data: result,
   });
-};
+});
 
-// get all services
-const getAllCategories = async (req: Request, res: Response) => {
+// Get all categories
+const getAllCategories = catchAsync(async (req: Request, res: Response) => {
   const result = await serviceService.getAllCategories(req.query);
   sendResponse(res, {
     statusCode: StatusCodes.OK,
@@ -25,10 +29,10 @@ const getAllCategories = async (req: Request, res: Response) => {
     message: "Categories retrieved successfully",
     data: result,
   });
-};
+});
 
-// update service
-const updateCategory = async (req: Request, res: Response) => {
+// Update category
+const updateCategory = catchAsync(async (req: Request, res: Response) => {
   const id = req.params.id;
   const payload = req.body;
   const result = await serviceService.updateCategory(id, payload);
@@ -38,19 +42,19 @@ const updateCategory = async (req: Request, res: Response) => {
     message: "Category updated successfully",
     data: result,
   });
-};
+});
 
-
-// delete service
-const deleteCategory = async (req: Request, res: Response) => {
+// Delete category
+const deleteCategory = catchAsync(async (req: Request, res: Response) => {
   const id = req.params.id;
   const result = await serviceService.deleteCategory(id);
   sendResponse(res, {
     statusCode: StatusCodes.OK,
     success: true,
     message: "Category deleted successfully",
+    data: result,
   });
-};
+});
 
 export const categoryController = {
   createCategory,

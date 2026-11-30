@@ -34,7 +34,26 @@ const updateServiceSchema = z.object({
     }),
 });
 
+const adminCreateServiceSchema = z.object({
+    body: z.object({
+        provider: z.string().min(1, "Business provider is required"),
+        name: z.string().min(1, "Service name is required"),
+        category: z.string().min(1, "Category is required"),
+        description: z.string().min(1, "Description is required"),
+        price: z.coerce.number().min(0, "Price must be a positive number"),
+        duration: z.string().min(1, "Duration is required"),
+        maxBookingsPerDay: z.coerce.number().min(1, "Max bookings per day must be at least 1").optional().default(5),
+        photos: z.array(z.string()).optional(),
+        features: z.array(z.string()).optional(),
+        clientRequirements: z.string().optional(),
+        cancellationPolicy: z.string().optional(),
+        serviceType: z.enum(["paid", "unpaid"]).optional().default("paid"),
+        isActive: z.boolean().optional().default(true),
+    }),
+});
+
 export const ServiceValidation = {
     createServiceSchema,
     updateServiceSchema,
+    adminCreateServiceSchema,
 };

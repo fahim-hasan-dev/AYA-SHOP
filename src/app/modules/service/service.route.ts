@@ -28,6 +28,13 @@ router.get("/my-services",
     ServiceController.getMyServices
 );
 
+router.post(
+    "/admin/create-service",
+    auth(USER_ROLES.ADMIN),
+    fileAndBodyProcessorUsingDiskStorage(),
+    validateRequest(ServiceValidation.adminCreateServiceSchema),
+    ServiceController.adminCreateService
+);
 router.get("/admin/all-services",
     auth(USER_ROLES.ADMIN),
     ServiceController.getAdminServices
